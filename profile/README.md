@@ -1,12 +1,41 @@
-## Hi there 👋
+# GDG on Campus – ASU
+![header](Header.jpg)
 
-<!--
+**GDG on Campus – Applied Science Private University (ASU)** is the official Google-supported student developer community at **Applied Science Private University**, Amman, Jordan.
 
-**Here are some ideas to get you started:**
+We focus on building strong technical foundations, encouraging collaboration, and bridging the gap between academic learning and real-world software engineering.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+---
+
+## What We Do
+- Technical workshops & study jams  
+- Developer talks and community events  
+- Programming competitions  
+- Open-source & student-led projects  
+
+---
+
+## Focus Areas
+- Web & Mobile Development  
+- Cloud & DevOps  
+- Competitive Programming  
+- Google Technologies  
+- Software Engineering Fundamentals  
+
+---
+
+## Community
+GDG on Campus ASU is open to all ASU students, regardless of experience level.  
+We value **learning, collaboration, and professionalism**.
+
+---
+
+## Code of Conduct
+This organization follows the **Google Developer Groups Code of Conduct**.  
+All members and contributors are expected to maintain a respectful and inclusive environment.
+
+---
+
+<p align="center">
+  <sub>GDG on Campus • Applied Science Private University • Amman, Jordan</sub>
+</p>
