@@ -1,5 +1,5 @@
 # GDG on Campus – ASU
-![header](Header.jpg)
+![header](Header.png)
 
 **GDG on Campus – Applied Science Private University (ASU)** is the official Google-supported student developer community at **Applied Science Private University**, Amman, Jordan.
 
